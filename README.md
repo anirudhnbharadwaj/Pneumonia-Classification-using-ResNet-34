@@ -10,7 +10,7 @@ Transfer learning against training from scratch on chest radiographs, compared c
 
 Test set of 624 images.
 
-| Initialisation | Accuracy | Normal precision / recall | Pneumonia precision / recall |
+| Initialization | Accuracy | Normal precision / recall | Pneumonia precision / recall |
 |---|---:|---:|---:|
 | **ImageNet weights** | **82%** | 0.96 / 0.55 | 0.78 / 0.99 |
 | From scratch | 70% | 0.98 / 0.21 | 0.68 / 1.00 |
@@ -21,7 +21,7 @@ pneumonia recall stays at 0.99.
 ## Method
 
 - ResNet-34 with dropout of 0.3 before a two class output layer.
-- Stratified five fold splits with a weighted sampler for the class imbalance.
+- Stratified five-fold splits with a weighted sampler for the class imbalance.
 - Rotation and flip augmentation at 224 × 224.
 - AdamW at 1e-3 with cosine annealing for 10 epochs.
 
